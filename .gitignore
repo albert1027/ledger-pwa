@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+.DS_Store
+
+# Privacy & Personal Financial Data Protection
+*.csv
+*ledger*.json
+data.json
+local-data/
+scripts/migrate_pixiu.py
+.env
+.env.*
+!.env.example
